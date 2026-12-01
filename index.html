@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocReplay: typing playback for Google Docs</title>
+<meta name="description" content="Watch a Google Doc being written, keystroke by keystroke. 30 days free, then $1 a month or $10 a year. Runs entirely in your browser.">
+<link rel="icon" href="icons/32.png">
+<style>
+  :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#868c98; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1f6fd1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 28px; height: 28px; }
+  nav .links a { color: var(--ink-2); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a:hover { color: var(--ink); }
+  header.hero { padding: 56px 0 40px; text-align: center; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.025em; margin: 0 auto 16px; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--ink-2); max-width: 620px; margin: 0 auto 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 9px; }
+  .cta[aria-disabled="true"] { background: #4a4e57; cursor: default; }
+  .price-note { color: var(--ink-3); font-size: 14px; margin-top: 12px; }
+  .shot { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.14); margin: 32px 0 0; }
+  section { padding: 64px 0; }
+  section.alt { background: var(--shell); }
+  h2 { font-size: 28px; letter-spacing: -.015em; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .grid h3 { font-size: 16px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .two p { color: var(--ink-2); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+  .plan .p { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .plan .s { color: var(--ink-3); font-size: 14px; }
+  .plan .t { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent); background: #e8f0fb; padding: 2px 8px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; margin-top: 20px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-3); font-weight: 600; font-size: 13px; }
+  footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--ink-2); margin-right: 18px; }
+  @media (max-width: 760px) { .grid, .two { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
+    <div class="links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a><a href="mailto:mattiasrup@icloud.com">Support</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1>Watch any Google Doc get written</h1>
+    <p class="lede">DocReplay plays back a document's revision history keystroke by keystroke, so you can see how it came together, when each part was written, and what was pasted in.</p>
+    <a class="cta" id="install" href="#" aria-disabled="true">Coming soon to the Chrome Web Store</a>
+    <p class="price-note">30 days free, no card needed. Then $1 a month or $10 a year.</p>
+    <img class="shot" src="img/replay.png" alt="DocReplay replaying an essay, with a popover showing when a sentence was written and by whom" width="1280" height="800">
+  </header>
+</div>
+
+<section class="alt" id="features">
+  <div class="wrap">
+    <h2>Typing playback for a tenth of Draftback's price</h2>
+    <div class="grid">
+      <div><h3>Keystroke replay</h3><p>Play from a blank page to the finished document at up to 1000×. Long pauses shrink to two seconds, so weeks of writing replay in minutes.</p></div>
+      <div><h3>When was this written?</h3><p>Click any word or select a passage to see exactly when it was typed and by whom, then jump to that moment.</p></div>
+      <div><h3>Large insertions</h3><p>Every big chunk added at once is listed and marked on the timeline, with how much of it is still in the document.</p></div>
+      <div><h3>Writing insights</h3><p>Active writing time, sessions, typing pace, word count over time, and a map of where in the document each edit happened.</p></div>
+      <div><h3>Find in history</h3><p>Search for a phrase and jump straight to the moment it was written.</p></div>
+      <div><h3>Live mode</h3><p>Watch collaborators' edits appear as they type. Export sessions and the full edit log as CSV or JSON.</p></div>
+    </div>
+    <img class="shot" src="img/insights.png" alt="DocReplay insights: writing time, sessions, word count over time, edit map and activity by day" width="1280" height="800" loading="lazy">
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap two">
+    <div>
+      <h2>Why it costs $1</h2>
+      <p>I saw how frustrated people were when Draftback went paid, and I get it. I also get why it happened. Google doesn't publish a supported way for developers to read Google Docs revision history. Tools like this read the same internal data the Docs editor uses, and Google changes it whenever they like, without notice or documentation. When that happens, the extension breaks until someone works out what changed and fixes it.</p>
+      <p>I still need to cover that time and my costs, so I priced DocReplay as low as I could.</p>
+    </div>
+    <div>
+      <div class="plans">
+        <div class="plan"><div class="p">$10</div><div class="s">per year</div><span class="t">Two months free</span></div>
+        <div class="plan"><div class="p">$1</div><div class="s">per month</div></div>
+      </div>
+      <table>
+        <thead><tr><th></th><th>Per month</th><th>Per year</th></tr></thead>
+        <tbody>
+          <tr><td><b>DocReplay</b></td><td>$1</td><td>$10</td></tr>
+          <tr><td>Draftback, regular</td><td>$9.99</td><td>$100</td></tr>
+          <tr><td>Draftback, teachers</td><td>$6.99</td><td>$40</td></tr>
+        </tbody>
+      </table>
+      <p class="price-note" style="text-align:left">Draftback prices as listed on draftback.com in November 2026. Every plan starts with a 30-day free trial, renews automatically until you cancel, and can be cancelled anytime from DocReplay's settings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="privacy">
+  <div class="wrap two">
+    <div>
+      <h2>Your documents never reach my servers</h2>
+      <p>There aren't any. DocReplay runs entirely in your browser: revision history goes straight from Google to your tab, gets processed there, and disappears when you close it. No analytics, no tracking, no ads. If you subscribe, ExtensionPay and Stripe handle your email and payment, and they never see document content.</p>
+      <p><a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+    <div>
+      <h2>For teachers and schools</h2>
+      <p>Because everything stays in the teacher's browser, no student work, names or edit history are disclosed to me or any third party, so no education records under FERPA are shared. DocReplay only works on documents you can already edit, and shows the same history Google gives editors under File &gt; Version history.</p>
+      <p>One request: a large insertion isn't proof of anything on its own. Students paste their own notes, accept suggestions and move paragraphs. Use it to start a conversation, not to end one.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></div>
+      <div>© 2026 Mattias Ruprecht</div>
+    </div>
+    <p>DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Google Docs is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>
