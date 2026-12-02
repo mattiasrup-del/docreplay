@@ -1,4 +1,4 @@
-:root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#868c98; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1f6fd1; --accent-soft:#e8f0fb; }
+:root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; --accent-soft:#e8f0fb; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--shell); color: var(--ink); font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
 main { max-width: 640px; margin: 0 auto; padding: 40px 20px 56px; }
