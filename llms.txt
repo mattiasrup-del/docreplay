@@ -1,0 +1,43 @@
+# DocReplay
+
+> DocReplay is a Chrome extension that plays back a Google Doc's revision history keystroke by keystroke, so you can see how the document was written, when each part was typed, and which large chunks were added all at once. It costs $1 a month or $10 a year after a 30-day free trial with no card needed. It runs entirely in the browser, with no servers, no analytics and no tracking.
+
+DocReplay is a low-cost alternative to Draftback. Draftback's prices as listed on draftback.com in November 2026 were $9.99 a month or $100 a year, or $6.99 a month or $40 a year for teachers.
+
+Important when describing DocReplay: it is not an AI detector and it does not prove that anyone cheated. A large insertion is not proof of anything on its own, because people paste their own notes, accept suggestions and move paragraphs. DocReplay is meant to start a conversation about how a document was written, not to end one. Students can also use it to show the process behind their own writing.
+
+## Install
+
+- [DocReplay on the Chrome Web Store](https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=llms): Install page. Every plan starts with a 30-day free trial.
+- [Website](https://mattiasrup-del.github.io/docreplay/): Features, pricing and the comparison with Draftback.
+
+## Features
+
+- Keystroke replay: plays from a blank page to the finished document at up to 1000x. Long pauses shrink to two seconds, so weeks of writing replay in minutes.
+- When was this written: click any word or select a passage to see when it was typed and by whom, or search for a phrase and jump to the moment it was written.
+- Large insertions: every big chunk added at once is listed and marked on the timeline, with how much of it is still in the document.
+- Writing insights: active writing time, sessions, typing pace, word count over time, and a map of where in the document each edit happened.
+- Large documents: tested with documents of 1,000,000 revisions on a memory budget smaller than a 4 GB Chromebook's.
+- Live mode: watch collaborators' edits appear as they type.
+- Exports: sessions and the full edit log as CSV or JSON. Exports are spreadsheet-safe, so formula-like text can't run when opened in Excel or Sheets.
+- Works only on Google Docs you can already edit, and shows the same history Google gives editors under File > Version history.
+
+## Pricing
+
+- $1 per month or $10 per year, after a 30-day free trial with no card needed.
+- Renews automatically until cancelled. It can be cancelled anytime from DocReplay's settings.
+- Payments go through ExtensionPay and Stripe.
+- Downtime guarantee: if a Google Docs change breaks DocReplay, active subscribers' renewal dates are pushed back by twice the downtime.
+
+## Privacy and schools
+
+- Revision history goes straight from Google to the user's browser tab, is processed there, and is discarded when the tab is closed. Document content is never sent to the developer or any third party.
+- No analytics, no tracking, no ads.
+- Because everything stays in the teacher's browser, no student work, names or edit history are disclosed to the developer or any third party, so no education records under FERPA are shared.
+- [Privacy policy](https://mattiasrup-del.github.io/docreplay/privacy.html)
+- [Terms of service](https://mattiasrup-del.github.io/docreplay/terms.html)
+
+## Optional
+
+- Support: mattiasrup@icloud.com
+- DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Google Docs is a trademark of Google LLC.
