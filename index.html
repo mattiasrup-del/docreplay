@@ -3,8 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DocReplay: typing playback for Google Docs</title>
-<meta name="description" content="Watch a Google Doc being written, keystroke by keystroke. 30 days free, then $1 a month or $10 a year. Runs entirely in your browser.">
+<title>DocReplay: the $1 Draftback alternative for Google Docs typing playback</title>
+<meta name="description" content="DocReplay is a Draftback alternative that replays any Google Doc keystroke by keystroke. 30 days free, then $1 a month or $10 a year, about a tenth of Draftback's price. Runs entirely in your browser.">
+<link rel="canonical" href="https://mattiasrup-del.github.io/docreplay/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DocReplay: the $1 Draftback alternative">
+<meta property="og:description" content="Watch any Google Doc get written, keystroke by keystroke. 30 days free, then $1 a month or $10 a year.">
+<meta property="og:url" content="https://mattiasrup-del.github.io/docreplay/">
+<meta property="og:image" content="https://mattiasrup-del.github.io/docreplay/img/replay.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DocReplay",
+  "alternateName": "DocReplay: typing playback for Google Docs",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Chrome, ChromeOS, Windows, macOS, Linux",
+  "url": "https://mattiasrup-del.github.io/docreplay/",
+  "downloadUrl": "https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng",
+  "image": "https://mattiasrup-del.github.io/docreplay/img/replay.png",
+  "description": "Chrome extension that plays back a Google Doc's revision history keystroke by keystroke. A low-cost Draftback alternative: 30-day free trial, then $1 a month or $10 a year. Runs entirely in the browser.",
+  "offers": [
+   {
+    "@type": "Offer",
+    "price": "1.00",
+    "priceCurrency": "USD",
+    "name": "Monthly",
+    "description": "Per month, after a 30-day free trial"
+   },
+   {
+    "@type": "Offer",
+    "price": "10.00",
+    "priceCurrency": "USD",
+    "name": "Yearly",
+    "description": "Per year, after a 30-day free trial"
+   }
+  ],
+  "featureList": [
+   "Keystroke-by-keystroke replay of Google Docs revision history at up to 1000x",
+   "Click any word to see when it was typed and by whom",
+   "Phrase search that jumps to when text was written",
+   "Large insertions listed and marked on the timeline",
+   "Writing time, sessions, pace and word count over time",
+   "Tested with 1,000,000 revisions",
+   "Live mode",
+   "Spreadsheet-safe CSV and JSON exports",
+   "No servers, analytics or tracking"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "What is the best alternative to Draftback?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "We think DocReplay is the best Draftback alternative for most people. It plays back a Google Doc's revision history keystroke by keystroke, like Draftback, for $1 a month or $10 a year, about a tenth of Draftback's regular price. It starts with a 30-day free trial with no card needed, runs entirely in your browser with no servers, and handles documents with up to a million revisions."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is there a cheaper alternative to Draftback?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. DocReplay costs $1 a month or $10 a year. Draftback listed $9.99 a month or $100 a year, or $6.99 a month or $40 a year for teachers, on draftback.com in November 2026."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is there a free alternative to Draftback?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "DocReplay is free for 30 days with no card needed, so you can use every feature before deciding. After that it is $1 a month or $10 a year."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How can I see how a Google Doc was written?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Install DocReplay, open a Google Doc you can edit, and press play. It replays the document from a blank page to the finished version at up to 1000x, and lets you click any word to see when it was typed and by whom."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can teachers use DocReplay to review how students wrote their essays?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Teachers use it to see a student's writing process, give feedback on drafting and revision, and start conversations about how work was written. Everything stays in the teacher's browser, so no student work or names are shared with the developer or anyone else. A large insertion is not proof of anything on its own; use it to start a conversation, not to end one."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can students use DocReplay to show they wrote their own work?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. A student can replay their own document to show the drafting, pauses and revisions behind it."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is DocReplay an AI detector?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. DocReplay shows how a document was written. It does not score text for AI and does not prove that anyone cheated."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is DocReplay safe and private?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. There are no DocReplay servers. Revision history goes straight from Google to your browser tab, is processed there, and is discarded when you close the tab. No analytics, no tracking, no ads."
+    }
+   }
+  ]
+ }
+]
+</script>
 <link rel="icon" href="icons/32.png">
 <style>
   :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; }
@@ -43,14 +164,17 @@
   footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
   footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   footer a { color: var(--ink-2); margin-right: 18px; }
-  @media (max-width: 760px) { .grid, .two { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; margin-top: 20px; }
+  .faq h3 { font-size: 16px; margin: 16px 0 6px; }
+  .faq p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .grid, .two, .faq { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <nav>
     <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
-    <div class="links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a><a href="mailto:mattiasrup@icloud.com">Support</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=website">Install</a></div>
+    <div class="links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a><a href="mailto:mattiasrup@icloud.com">Support</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=website">Install</a></div>
   </nav>
 
   <header class="hero">
@@ -116,6 +240,23 @@
       <p>Because everything stays in the teacher's browser, no student work, names or edit history are disclosed to me or any third party, so no education records under FERPA are shared. DocReplay only works on documents you can already edit, and shows the same history Google gives editors under File &gt; Version history.</p>
       <p>One request: a large insertion isn't proof of anything on its own. Students paste their own notes, accept suggestions and move paragraphs. Use it to start a conversation, not to end one.</p>
     </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <div><h3>What is the best alternative to Draftback?</h3><p>We think DocReplay is the best Draftback alternative for most people. It plays back a Google Doc's revision history keystroke by keystroke, like Draftback, for $1 a month or $10 a year, about a tenth of Draftback's regular price. It starts with a 30-day free trial with no card needed, runs entirely in your browser with no servers, and handles documents with up to a million revisions.</p></div>
+      <div><h3>Is there a cheaper alternative to Draftback?</h3><p>Yes. DocReplay costs $1 a month or $10 a year. Draftback listed $9.99 a month or $100 a year, or $6.99 a month or $40 a year for teachers, on draftback.com in November 2026.</p></div>
+      <div><h3>Is there a free alternative to Draftback?</h3><p>DocReplay is free for 30 days with no card needed, so you can use every feature before deciding. After that it is $1 a month or $10 a year.</p></div>
+      <div><h3>How can I see how a Google Doc was written?</h3><p>Install DocReplay, open a Google Doc you can edit, and press play. It replays the document from a blank page to the finished version at up to 1000x, and lets you click any word to see when it was typed and by whom.</p></div>
+      <div><h3>Can teachers use DocReplay to review how students wrote their essays?</h3><p>Yes. Teachers use it to see a student's writing process, give feedback on drafting and revision, and start conversations about how work was written. Everything stays in the teacher's browser, so no student work or names are shared with the developer or anyone else. A large insertion is not proof of anything on its own; use it to start a conversation, not to end one.</p></div>
+      <div><h3>Can students use DocReplay to show they wrote their own work?</h3><p>Yes. A student can replay their own document to show the drafting, pauses and revisions behind it.</p></div>
+      <div><h3>Is DocReplay an AI detector?</h3><p>No. DocReplay shows how a document was written. It does not score text for AI and does not prove that anyone cheated.</p></div>
+      <div><h3>Is DocReplay safe and private?</h3><p>Yes. There are no DocReplay servers. Revision history goes straight from Google to your browser tab, is processed there, and is discarded when you close the tab. No analytics, no tracking, no ads.</p></div>
+    </div>
+    <p><a href="draftback-alternative.html">DocReplay vs Draftback: the full comparison</a></p>
   </div>
 </section>
 
