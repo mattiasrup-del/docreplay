@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to replay a Google Doc and see how long it took to write</title>
+<meta name="description" content="Watch a Google Doc get written from the blank page, see active writing time, and find when a sentence was added. The free built-in method and the replay method.">
+<link rel="canonical" href="https://mattiasrup-del.github.io/docreplay/replay-google-docs-history.html">
+<link rel="icon" href="icons/32.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to replay a Google Doc from the first word to the last">
+<meta property="og:description" content="Watch a Google Doc get written from the blank page, see active writing time, and find when a sentence was added. The free built-in method and the replay method.">
+<meta property="og:image" content="https://mattiasrup-del.github.io/docreplay/img/replay.png">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to replay a Google Doc from the first word to the last",
+  "description": "Watch a Google Doc get written from the blank page, see active writing time, and find when a sentence was added. The free built-in method and the replay method.",
+  "datePublished": "2026-12-18",
+  "author": {
+   "@type": "Person",
+   "name": "Mattias Ruprecht"
+  },
+  "mainEntityOfPage": "https://mattiasrup-del.github.io/docreplay/replay-google-docs-history.html"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Can I replay a document I can only view?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Google gives edit history only to people with edit access."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does it work on Word files?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. It works on Google Docs, in Chrome on a computer."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Will other people know I replayed the document?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "DocReplay only reads the history. It doesn't change the document or notify anyone."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What does it cost?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Free for 30 days with no card, then $1 a month or $10 a year. Google's built-in version history is always free."
+    }
+   }
+  ]
+ }
+]
+</script>
+<style>
+  :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 28px; height: 28px; }
+  nav .links a { color: var(--ink-2); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a:hover { color: var(--ink); }
+  header.hero { padding: 56px 0 40px; text-align: center; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.025em; margin: 0 auto 16px; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--ink-2); max-width: 620px; margin: 0 auto 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 9px; }
+  .cta[aria-disabled="true"] { background: #4a4e57; cursor: default; }
+  .price-note { color: var(--ink-3); font-size: 14px; margin-top: 12px; }
+  .shot { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.14); margin: 32px 0 0; }
+  section { padding: 64px 0; }
+  section.alt { background: var(--shell); }
+  h2 { font-size: 28px; letter-spacing: -.015em; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .grid h3 { font-size: 16px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .two p { color: var(--ink-2); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+  .plan .p { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .plan .s { color: var(--ink-3); font-size: 14px; }
+  .plan .t { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent); background: #e8f0fb; padding: 2px 8px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; margin-top: 20px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-3); font-weight: 600; font-size: 13px; }
+  footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--ink-2); margin-right: 18px; }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; margin-top: 20px; }
+  .faq h3 { font-size: 16px; margin: 16px 0 6px; }
+  .faq p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .grid, .two, .faq { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+  .art { max-width: 720px; margin: 0 auto; padding: 24px 24px 56px; }
+  .art h1 { margin: 24px 0 14px; max-width: none; font-size: clamp(30px, 4.4vw, 42px); }
+  .art h2 { margin: 36px 0 10px; font-size: 23px; }
+  .art li { margin: 6px 0; }
+  .note { background: var(--shell); border-radius: 10px; padding: 14px 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
+    <div class="links"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Install</a></div>
+  </nav>
+</div>
+<article class="art">
+<h1>How to replay a Google Doc from the first word to the last</h1>
+<p>Google Docs remembers how a document was written. There are two ways to look at that: the built-in version history, which is free, and a replay extension, which plays the edits back like a video.</p>
+<h2>Built in: version history</h2>
+<p>Open the document and choose <b>File &gt; Version history &gt; See version history</b>. You get a list of dated snapshots with changes highlighted. This is enough when you want to restore an old draft or check what changed on a given day.</p>
+<p>It doesn't play the edits in order, add up writing time, or tell you when one particular sentence appeared without some hunting.</p>
+<h2>Replay: watch it being written</h2>
+<ol>
+<li>Add <a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">DocReplay</a> to Chrome. I'm the developer. It's free for 30 days with no card.</li>
+<li>Open any Google Doc you can edit and reload the tab.</li>
+<li>Click the DocReplay button at the bottom left, or press <b>Alt+Shift+R</b>.</li>
+<li>Press play. Long pauses shrink to two seconds, so weeks of writing go by in minutes.</li>
+</ol>
+<img class="shot" src="img/replay.png" alt="DocReplay playing back a Google Doc, with the timeline below the page">
+<h2>What you can find out</h2>
+<ul>
+<li><b>How long it took.</b> Active writing time, number of sessions, and word count over time.</li>
+<li><b>When a sentence was written.</b> Click any word, or search for a phrase and jump to the moment it appeared.</li>
+<li><b>What got cut.</b> Deleted text shows up in the replay at the point you removed it.</li>
+<li><b>Who wrote which part.</b> In a shared document, each editor's text can be tinted.</li>
+</ul>
+<h2>For teachers giving feedback on drafting</h2>
+<p>A finished essay hides the work. Watching the draft take shape shows where a student got stuck, what they reworked, and whether revision went past fixing commas. That gives you something specific to say: "you rewrote this opening three times, and the third one is the strongest. What changed?"</p>
+<p>It helps with group projects too, because you can see how the sections came together and give each person feedback on their own part.</p>
+<p>Student writing stays in your browser. DocReplay has no servers and no analytics, so no document text or names reach me. Your school's rules about extensions still apply, so check with your IT team if you use a managed account.</p>
+<h2>Common questions</h2>
+<h3>Can I replay a document I can only view?</h3>
+<p>No. Google gives edit history only to people with edit access.</p>
+<h3>Does it work on Word files?</h3>
+<p>No. It works on Google Docs, in Chrome on a computer.</p>
+<h3>Will other people know I replayed the document?</h3>
+<p>DocReplay only reads the history. It doesn't change the document or notify anyone.</p>
+<h3>What does it cost?</h3>
+<p>Free for 30 days with no card, then $1 a month or $10 a year. Google's built-in version history is always free.</p>
+
+<p style="margin-top:32px"><a class="cta" href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Try DocReplay free for 30 days</a></p>
+<p class="price-note">No card needed. Then $1 a month or $10 a year.</p>
+</article>
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <div><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></div>
+      <div>© 2026 DocReplay · Developed by Mattias Ruprecht, operated by Yue Tan</div>
+    </div>
+    <p>DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Draftback is a trademark of its owner. Google Docs is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>

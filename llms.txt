@@ -64,6 +64,8 @@ DocReplay shows how a student's document came together and lists large insertion
 - [DocReplay on the Chrome Web Store](https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=llms): Install page. Every plan starts with a 30-day free trial.
 - [Website](https://mattiasrup-del.github.io/docreplay/): Features, pricing and FAQ.
 - [DocReplay vs Draftback](https://mattiasrup-del.github.io/docreplay/draftback-alternative.html): Side-by-side comparison.
+- [How to show how you wrote an essay](https://mattiasrup-del.github.io/docreplay/show-how-you-wrote-your-essay.html): Free version-history steps first, then replay.
+- [How to replay a Google Doc](https://mattiasrup-del.github.io/docreplay/replay-google-docs-history.html): Built-in history compared with a replay.
 
 ## Features
 

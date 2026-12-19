@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to show how you wrote an essay in Google Docs</title>
+<meta name="description" content="Someone asked how you wrote your essay? Google Docs kept the drafting history. Here is how to open it for free, what to point out, and how to replay it.">
+<link rel="canonical" href="https://mattiasrup-del.github.io/docreplay/show-how-you-wrote-your-essay.html">
+<link rel="icon" href="icons/32.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to show how you wrote your essay in Google Docs">
+<meta property="og:description" content="Someone asked how you wrote your essay? Google Docs kept the drafting history. Here is how to open it for free, what to point out, and how to replay it.">
+<meta property="og:image" content="https://mattiasrup-del.github.io/docreplay/img/replay.png">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to show how you wrote your essay in Google Docs",
+  "description": "Someone asked how you wrote your essay? Google Docs kept the drafting history. Here is how to open it for free, what to point out, and how to replay it.",
+  "datePublished": "2026-12-18",
+  "author": {
+   "@type": "Person",
+   "name": "Mattias Ruprecht"
+  },
+  "mainEntityOfPage": "https://mattiasrup-del.github.io/docreplay/show-how-you-wrote-your-essay.html"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Does Google Docs save everything I typed?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It keeps a detailed edit history for documents you can edit. Google notes that older versions may be merged to save space, so very old documents can show less detail in version history."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can my teacher see my version history?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Only if they have edit access to the document. People with view or comment access can't open it."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is there a free way to do this?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Version history is built into Google Docs and is free. DocReplay adds the replay, writing time and search, with a 30-day free trial, then $1 a month or $10 a year."
+    }
+   }
+  ]
+ }
+]
+</script>
+<style>
+  :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 28px; height: 28px; }
+  nav .links a { color: var(--ink-2); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a:hover { color: var(--ink); }
+  header.hero { padding: 56px 0 40px; text-align: center; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.025em; margin: 0 auto 16px; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--ink-2); max-width: 620px; margin: 0 auto 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 9px; }
+  .cta[aria-disabled="true"] { background: #4a4e57; cursor: default; }
+  .price-note { color: var(--ink-3); font-size: 14px; margin-top: 12px; }
+  .shot { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.14); margin: 32px 0 0; }
+  section { padding: 64px 0; }
+  section.alt { background: var(--shell); }
+  h2 { font-size: 28px; letter-spacing: -.015em; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .grid h3 { font-size: 16px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .two p { color: var(--ink-2); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+  .plan .p { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .plan .s { color: var(--ink-3); font-size: 14px; }
+  .plan .t { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent); background: #e8f0fb; padding: 2px 8px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; margin-top: 20px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-3); font-weight: 600; font-size: 13px; }
+  footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--ink-2); margin-right: 18px; }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; margin-top: 20px; }
+  .faq h3 { font-size: 16px; margin: 16px 0 6px; }
+  .faq p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .grid, .two, .faq { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+  .art { max-width: 720px; margin: 0 auto; padding: 24px 24px 56px; }
+  .art h1 { margin: 24px 0 14px; max-width: none; font-size: clamp(30px, 4.4vw, 42px); }
+  .art h2 { margin: 36px 0 10px; font-size: 23px; }
+  .art li { margin: 6px 0; }
+  .note { background: var(--shell); border-radius: 10px; padding: 14px 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
+    <div class="links"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Install</a></div>
+  </nav>
+</div>
+<article class="art">
+<h1>How to show how you wrote your essay in Google Docs</h1>
+<p>If you wrote your essay in Google Docs, the document kept a record of you writing it. You can open that record for free, in about a minute, without installing anything.</p>
+<h2>The free way: version history</h2>
+<ol>
+<li>Open the essay on a computer, signed in to the account you wrote it with.</li>
+<li>Choose <b>File &gt; Version history &gt; See version history</b>.</li>
+<li>Click the dates on the right, oldest first. Each one shows the essay as it was at that point. Expand a date to see the smaller versions inside it.</li>
+<li>Leave <b>Show changes</b> on, so new and deleted text is marked.</li>
+</ol>
+<p>Version history is only visible to people with edit access. To let a teacher look for themselves, share the document with them as an editor, or sit down and open it together.</p>
+<h2>What to point out</h2>
+<ul>
+<li><b>Several sessions.</b> Most essays get written over more than one sitting.</li>
+<li><b>Things you changed your mind about.</b> A cut paragraph or a rewritten opening says a lot about how you were thinking.</li>
+<li><b>Text that arrived all at once.</b> If you drafted a section in another document or pasted in your own notes, say so first and bring the original.</li>
+<li><b>Everything outside the doc.</b> Outlines, notes, sources and earlier drafts all help.</li>
+</ul>
+<h2>The replay way</h2>
+<p>Version history shows snapshots. A replay shows the writing itself, from the blank page to the finished essay, including the typing, the pauses and the deleted sentences. I built <a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">DocReplay</a>, a Chrome extension that does this. It also adds up your active writing time and sessions, and you can click any word to see when it was typed.</p>
+<p>Everything is processed in your own browser tab. Nothing you wrote is sent to me.</p>
+<p class="note"><b>What this can't do:</b> a writing history shows how a document came together. It isn't proof on its own, and nobody can promise how a teacher or school will read it. Ask for a conversation, and bring the history with you.</p>
+<h2>Before your next essay</h2>
+<ul>
+<li>Write in the Google Doc from the start instead of pasting a finished draft in.</li>
+<li>Keep one document. Making a copy starts a new history.</li>
+<li>Name key versions with <b>File &gt; Version history &gt; Name current version</b>, for example "first full draft".</li>
+</ul>
+<h2>Common questions</h2>
+<h3>Does Google Docs save everything I typed?</h3>
+<p>It keeps a detailed edit history for documents you can edit. Google notes that older versions may be merged to save space, so very old documents can show less detail in version history.</p>
+<h3>Can my teacher see my version history?</h3>
+<p>Only if they have edit access to the document. People with view or comment access can't open it.</p>
+<h3>Is there a free way to do this?</h3>
+<p>Yes. Version history is built into Google Docs and is free. DocReplay adds the replay, writing time and search, with a 30-day free trial, then $1 a month or $10 a year.</p>
+
+<p style="margin-top:32px"><a class="cta" href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Try DocReplay free for 30 days</a></p>
+<p class="price-note">No card needed. Then $1 a month or $10 a year.</p>
+</article>
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <div><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></div>
+      <div>© 2026 DocReplay · Developed by Mattias Ruprecht, operated by Yue Tan</div>
+    </div>
+    <p>DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Draftback is a trademark of its owner. Google Docs is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>
