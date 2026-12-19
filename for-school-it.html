@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocReplay for school IT: permissions, data and how to allow it</title>
+<meta name="description" content="What DocReplay can access, which sites it contacts, what it stores, and how a Google Workspace admin can allow it by extension ID.">
+<link rel="canonical" href="https://mattiasrup-del.github.io/docreplay/for-school-it.html">
+<link rel="icon" href="icons/32.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DocReplay for school IT staff">
+<meta property="og:description" content="What DocReplay can access, which sites it contacts, what it stores, and how a Google Workspace admin can allow it by extension ID.">
+<meta property="og:image" content="https://mattiasrup-del.github.io/docreplay/img/replay.png">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "DocReplay for school IT staff",
+  "description": "What DocReplay can access, which sites it contacts, what it stores, and how a Google Workspace admin can allow it by extension ID.",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "author": {
+   "@type": "Person",
+   "name": "Mattias Ruprecht"
+  },
+  "mainEntityOfPage": "https://mattiasrup-del.github.io/docreplay/for-school-it.html"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Does DocReplay share education records with its developer?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Student writing, names and edit history are processed in the teacher's browser and are not sent to the developer or any third party. Your own policies on reviewing student work still apply."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does it work on managed Chromebooks?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It needs Chrome 111 or newer and an admin who allows the extension. Large documents were tested on a memory budget smaller than a 4 GB Chromebook's."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can a teacher see documents they couldn't see before?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. It works only on documents the teacher can already edit, and shows the history Google already gives editors."
+    }
+   }
+  ]
+ }
+]
+</script>
+<style>
+  :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 28px; height: 28px; }
+  nav .links a { color: var(--ink-2); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a:hover { color: var(--ink); }
+  header.hero { padding: 56px 0 40px; text-align: center; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.025em; margin: 0 auto 16px; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--ink-2); max-width: 620px; margin: 0 auto 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 9px; }
+  .cta[aria-disabled="true"] { background: #4a4e57; cursor: default; }
+  .price-note { color: var(--ink-3); font-size: 14px; margin-top: 12px; }
+  .shot { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.14); margin: 32px 0 0; }
+  section { padding: 64px 0; }
+  section.alt { background: var(--shell); }
+  h2 { font-size: 28px; letter-spacing: -.015em; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .grid h3 { font-size: 16px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .two p { color: var(--ink-2); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+  .plan .p { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .plan .s { color: var(--ink-3); font-size: 14px; }
+  .plan .t { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent); background: #e8f0fb; padding: 2px 8px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; margin-top: 20px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-3); font-weight: 600; font-size: 13px; }
+  footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--ink-2); margin-right: 18px; }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; margin-top: 20px; }
+  .faq h3 { font-size: 16px; margin: 16px 0 6px; }
+  .faq p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .grid, .two, .faq { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+  .art { max-width: 720px; margin: 0 auto; padding: 24px 24px 56px; }
+  .art h1 { margin: 24px 0 14px; max-width: none; font-size: clamp(30px, 4.4vw, 42px); }
+  .art h2 { margin: 36px 0 10px; font-size: 23px; }
+  .art li { margin: 6px 0; }
+  .note { background: var(--shell); border-radius: 10px; padding: 14px 18px; }
+  .art { max-width: 900px; }
+  .art table { max-width: none; }
+  .scroll { overflow-x: auto; }
+  .art td { vertical-align: top; }
+  pre { background: var(--shell); border-radius: 10px; padding: 14px 18px; overflow-x: auto; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
+    <div class="links"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=school-it">Install</a></div>
+  </nav>
+</div>
+<article class="art">
+<h1>DocReplay for school IT staff</h1>
+<p>A teacher probably sent you this page. It covers what DocReplay can access, what it stores, and how to allow it.</p>
+<h2>Summary</h2>
+<ul>
+<li>A Chrome extension that replays the edit history of a Google Doc the user can already edit.</li>
+<li>Student writing is processed in the teacher's browser tab and is never sent to us. We have no servers.</li>
+<li>No analytics, ads or tracking. Nobody creates a DocReplay account.</li>
+<li>It doesn't score text for AI or make any claim about cheating.</li>
+</ul>
+<h2>What it can access</h2>
+<div class="scroll"><table>
+<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><code>docs.google.com/document/*</code></td><td>Adds the replay button, and requests the document's revision history when the user opens DocReplay.</td></tr>
+<tr><td><code>scripting</code></td><td>Reads the request token the open Docs page already uses for version history. It's only sent back to docs.google.com.</td></tr>
+<tr><td><code>storage</code></td><td>Saves settings, the trial start date and subscription status.</td></tr>
+<tr><td><code>extensionpay.com</code> (content script)</td><td>Lets the extension know when a subscription payment finishes.</td></tr>
+</tbody></table></div>
+<p>It can't read Drive, Gmail, Classroom or other websites, and it can't open documents the user doesn't have edit access to.</p>
+<h2>What it contacts</h2>
+<ul>
+<li><b>docs.google.com</b>, for the revision history.</li>
+<li><b>extensionpay.com</b>, only once someone chooses to subscribe or restore a purchase. From then on it checks whether the subscription is active. Payment runs through Stripe. Neither one receives document content, titles or student names.</li>
+</ul>
+<h2>What it stores</h2>
+<p>Settings, the trial date, whether the review reminder was answered, and for subscribers a cached subscription record with their email and plan. Document content is held in the tab's memory and is gone when the tab closes. The only file it creates is an export the user asks for.</p>
+<h2>How to allow it</h2>
+<p>Extension ID:</p>
+<pre>eepaiehgloahfgpnmehlknijemjcdmng</pre>
+<p>In the Google Admin console, go to <b>Devices &gt; Chrome &gt; Apps &amp; extensions &gt; Users &amp; browsers</b>. Pick the organizational unit, such as teaching staff, then use <b>Add &gt; Add from Chrome Web Store</b> and find DocReplay. Google's guide: <a href="https://support.google.com/chrome/a/answer/10405494">allow or block apps and extensions</a>.</p>
+<p>If you manage browsers with the <code>ExtensionSettings</code> policy, add:</p>
+<pre>{
+  "eepaiehgloahfgpnmehlknijemjcdmng": {
+    "installation_mode": "allowed"
+  }
+}</pre>
+<p>You can allow it for staff only. Students don't need it for a teacher to use it.</p>
+<h2>Cost</h2>
+<p>Free for 30 days with no card, then $1 a month or $10 a year per person. There's no school-wide licence yet. If you'd want one, email me and say how many teachers it's for.</p>
+<h2>Documents</h2>
+<ul>
+<li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li>Security or privacy questions: <a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></li>
+</ul>
+<h2>Common questions</h2>
+<h3>Does DocReplay share education records with its developer?</h3>
+<p>No. Student writing, names and edit history are processed in the teacher's browser and are not sent to the developer or any third party. Your own policies on reviewing student work still apply.</p>
+<h3>Does it work on managed Chromebooks?</h3>
+<p>It needs Chrome 111 or newer and an admin who allows the extension. Large documents were tested on a memory budget smaller than a 4 GB Chromebook's.</p>
+<h3>Can a teacher see documents they couldn't see before?</h3>
+<p>No. It works only on documents the teacher can already edit, and shows the history Google already gives editors.</p>
+
+<p style="margin-top:32px"><a class="cta" href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=school-it">Try DocReplay free for 30 days</a></p>
+<p class="price-note">No card needed. Then $1 a month or $10 a year.</p>
+</article>
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <div><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></div>
+      <div>© 2026 DocReplay · Developed by Mattias Ruprecht, operated by Yue Tan</div>
+    </div>
+    <p>DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Draftback is a trademark of its owner. Google Docs is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>

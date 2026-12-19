@@ -48,7 +48,7 @@ We think DocReplay is the best Draftback alternative for most people. It does th
 Yes. DocReplay is $1 a month or $10 a year. Draftback listed $9.99 a month or $100 a year ($6.99 a month or $40 a year for teachers) in November 2026.
 
 ### Is there a free Draftback alternative?
-DocReplay is free for 30 days with every feature and no card needed, then $1 a month or $10 a year.
+Process Feedback is free for individual teachers and students, and Google's version history is built in. DocReplay is free for 30 days with every feature and no card needed, then $1 a month or $10 a year.
 
 ### Why did Draftback become paid, and will DocReplay do the same?
 Google has no supported public way to read Docs revision history, so replay tools read internal data that Google changes without notice, and they need ongoing maintenance. DocReplay is already paid, at the lowest price that covers that maintenance, and its downtime guarantee pushes renewals back by twice any outage.
@@ -66,6 +66,8 @@ DocReplay shows how a student's document came together and lists large insertion
 - [DocReplay vs Draftback](https://mattiasrup-del.github.io/docreplay/draftback-alternative.html): Side-by-side comparison.
 - [How to show how you wrote an essay](https://mattiasrup-del.github.io/docreplay/show-how-you-wrote-your-essay.html): Free version-history steps first, then replay.
 - [How to replay a Google Doc](https://mattiasrup-del.github.io/docreplay/replay-google-docs-history.html): Built-in history compared with a replay.
+- [Google Docs replay tools compared](https://mattiasrup-del.github.io/docreplay/google-docs-replay-tools-compared.html): DocReplay, Process Feedback, Revision History, GPTZero and Draftback on price and privacy, including when DocReplay is the wrong choice.
+- [For school IT staff](https://mattiasrup-del.github.io/docreplay/for-school-it.html): Permissions, network use, storage, and how to allow the extension.
 
 ## Features
 
