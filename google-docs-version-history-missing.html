@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Docs version history missing or greyed out? What to check</title>
+<meta name="description" content="Why Google Docs version history is missing, greyed out or has gaps: edit access, merged versions, copied files and deleted history, and what you can do.">
+<link rel="canonical" href="https://mattiasrup-del.github.io/docreplay/google-docs-version-history-missing.html">
+<link rel="icon" href="icons/32.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Docs version history missing or greyed out? What to check">
+<meta property="og:description" content="Why Google Docs version history is missing, greyed out or has gaps: edit access, merged versions, copied files and deleted history, and what you can do.">
+<meta property="og:image" content="https://mattiasrup-del.github.io/docreplay/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Watch any Google Doc being written. Free for 30 days, no card needed.">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Google Docs version history missing or greyed out? What to check",
+  "description": "Why Google Docs version history is missing, greyed out or has gaps: edit access, merged versions, copied files and deleted history, and what you can do.",
+  "datePublished": "2026-12-26",
+  "author": {
+   "@type": "Person",
+   "name": "Mattias Ruprecht"
+  },
+  "mainEntityOfPage": "https://mattiasrup-del.github.io/docreplay/google-docs-version-history-missing.html"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Can deleted Google Docs version history be recovered?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Google says deleting version history is permanent and can't be undone. If someone made a copy or downloaded the file earlier, that copy may still have the text."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does making a copy keep the version history?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. The copy starts a new history. The original file keeps the old one."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How long does Google Docs keep version history?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Google's help page doesn't give a time limit for Docs. It says revisions may occasionally be merged, so name the versions you want to keep."
+    }
+   }
+  ]
+ }
+]
+</script>
+<style>
+  :root { --ink:#1b1d21; --ink-2:#545a66; --ink-3:#666c78; --line:#e3e5e9; --shell:#f3f4f6; --accent:#1a66c4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 28px; height: 28px; }
+  nav .links a { color: var(--ink-2); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a:hover { color: var(--ink); }
+  header.hero { padding: 56px 0 40px; text-align: center; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.025em; margin: 0 auto 16px; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--ink-2); max-width: 620px; margin: 0 auto 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 9px; }
+  .cta[aria-disabled="true"] { background: #4a4e57; cursor: default; }
+  .price-note { color: var(--ink-3); font-size: 14px; margin-top: 12px; }
+  .shot { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.14); margin: 32px 0 0; }
+  section { padding: 64px 0; }
+  section.alt { background: var(--shell); }
+  h2 { font-size: 28px; letter-spacing: -.015em; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .grid h3 { font-size: 16px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .two p { color: var(--ink-2); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+  .plan .p { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .plan .s { color: var(--ink-3); font-size: 14px; }
+  .plan .t { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent); background: #e8f0fb; padding: 2px 8px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; max-width: 520px; margin-top: 20px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-3); font-weight: 600; font-size: 13px; }
+  footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--ink-2); margin-right: 18px; }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; margin-top: 20px; }
+  .faq h3 { font-size: 16px; margin: 16px 0 6px; }
+  .faq p { margin: 0; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .grid, .two, .faq { grid-template-columns: 1fr; } nav .links a:not(:last-child) { display: none; } }
+  .art { max-width: 720px; margin: 0 auto; padding: 24px 24px 56px; }
+  .art h1 { margin: 24px 0 14px; max-width: none; font-size: clamp(30px, 4.4vw, 42px); }
+  .art h2 { margin: 36px 0 10px; font-size: 23px; }
+  .art li { margin: 6px 0; }
+  .note { background: var(--shell); border-radius: 10px; padding: 14px 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icons/128.png" alt="">DocReplay</a>
+    <div class="links"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Install</a></div>
+  </nav>
+</div>
+<article class="art">
+<h1>Google Docs version history missing or greyed out? What to check</h1>
+<p>Most of the time there is a simple reason: you don't have edit access, you're looking at a copy, or older versions were merged. Check these in order.</p>
+<h2>1. Can you edit the document?</h2>
+<p>You need permission to edit a file to see its earlier versions. If the toolbar says "Viewing" or "Commenting" and you can't switch it to "Editing", ask the owner for edit access. Also check that you're signed in to the right Google account.</p>
+<h2>2. Is it a copy?</h2>
+<p>A copy starts its own history from the moment it was made. The earlier drafts are still in the original, so look for that file or ask the person who has it.</p>
+<h2>3. Were versions merged?</h2>
+<p><a href="https://support.google.com/docs/answer/190843">Google's help page</a> says revisions "may occasionally be merged". You'll see fewer steps than you expect, with bigger changes between them. Click the arrow beside a date to expand it before you decide something is gone.</p>
+<h2>4. Is "Only show named versions" on?</h2>
+<p>That switch in the version history panel hides everything that hasn't been given a name. Turn it off.</p>
+<h2>5. Did the owner delete the history?</h2>
+<p>Google now lets the owner of a file delete its version history, on personal Google accounts. They can remove all unnamed versions, or everything up to a chosen point. Google says this is permanent and can't be undone. Named versions are kept.</p>
+<h2>How to keep your history safe</h2>
+<ul>
+<li>Name the drafts that matter: in version history, click <b>More</b> beside a version, then <b>Name this version</b>. Google says named versions aren't merged. You can have up to 40 in a document.</li>
+<li>Keep working in one file instead of making copies.</li>
+<li>Write in the document from the start, so there is a history to look back on.</li>
+</ul>
+<h2>If the history is there but hard to read</h2>
+<p>Version history shows snapshots. <a href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">DocReplay</a>, the Chrome extension I make, plays the edits back in order and lets you search for a phrase to find when it was typed. It reads the same history Google keeps, so it can't bring back anything that was deleted, and it also needs edit access.</p>
+<h2>Common questions</h2>
+<h3>Can deleted Google Docs version history be recovered?</h3>
+<p>Google says deleting version history is permanent and can&#x27;t be undone. If someone made a copy or downloaded the file earlier, that copy may still have the text.</p>
+<h3>Does making a copy keep the version history?</h3>
+<p>No. The copy starts a new history. The original file keeps the old one.</p>
+<h3>How long does Google Docs keep version history?</h3>
+<p>Google&#x27;s help page doesn&#x27;t give a time limit for Docs. It says revisions may occasionally be merged, so name the versions you want to keep.</p>
+
+<p style="margin-top:32px"><a class="cta" href="https://chromewebstore.google.com/detail/docreplay-typing-playback/eepaiehgloahfgpnmehlknijemjcdmng?utm_source=guide">Try DocReplay free for 30 days</a></p>
+<p class="price-note">No card needed. Then $3 a month or $24 a year.</p>
+<h2>More guides</h2>
+<ul>
+<li><a href="how-long-spent-on-google-doc.html">How to see how long you spent on a Google Doc</a></li>
+<li><a href="who-wrote-what-google-docs.html">How to see who wrote what in a Google Doc</a></li>
+<li><a href="show-how-you-wrote-your-essay.html">How to show how you wrote your essay</a></li>
+<li><a href="google-docs-replay-tools-compared.html">Replay tools compared, including free ones</a></li>
+</ul>
+</article>
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <div><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:mattiasrup@icloud.com">mattiasrup@icloud.com</a></div>
+      <div>© 2026 DocReplay · Developed by Mattias Ruprecht, operated by Yue Tan</div>
+    </div>
+    <p>DocReplay is not made by, endorsed by, or affiliated with Google or Draftback. Draftback is a trademark of its owner. Google Docs is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>

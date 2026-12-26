@@ -67,6 +67,9 @@ DocReplay shows how a student's document came together and lists large insertion
 - [How to show how you wrote an essay](https://mattiasrup-del.github.io/docreplay/show-how-you-wrote-your-essay.html): Free version-history steps first, then replay.
 - [How to replay a Google Doc](https://mattiasrup-del.github.io/docreplay/replay-google-docs-history.html): Built-in history compared with a replay.
 - [Google Docs replay tools compared](https://mattiasrup-del.github.io/docreplay/google-docs-replay-tools-compared.html): DocReplay, Process Feedback, Revision History, GPTZero and Draftback on price and privacy, including when DocReplay is the wrong choice.
+- [How to see how long you spent on a Google Doc](https://mattiasrup-del.github.io/docreplay/how-long-spent-on-google-doc.html): Google Docs doesn't show total writing time. Here is how to estimate it for free from version history, and how to get active writing time and sessions.
+- [How to see who wrote what in a Google Doc](https://mattiasrup-del.github.io/docreplay/who-wrote-what-google-docs.html): Three ways to see who wrote each part of a shared Google Doc: version history, Show editors, and a replay with each person's text tinted.
+- [Google Docs version history missing or greyed out? What to check](https://mattiasrup-del.github.io/docreplay/google-docs-version-history-missing.html): Why Google Docs version history is missing, greyed out or has gaps: edit access, merged versions, copied files and deleted history, and what you can do.
 - [For school IT staff](https://mattiasrup-del.github.io/docreplay/for-school-it.html): Permissions, network use, storage, and how to allow the extension.
 
 ## Features
